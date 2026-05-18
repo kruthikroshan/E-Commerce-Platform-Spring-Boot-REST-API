@@ -1,0 +1,11 @@
+target
+.mvn
+.idea
+.vscode
+.git
+*.iml
+*.class
+logs
+*.log
+/.env
+/.DS_Store
