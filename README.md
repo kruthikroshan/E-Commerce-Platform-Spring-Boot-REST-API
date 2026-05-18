@@ -199,3 +199,14 @@ ecommerce-springboot/
 ---
 
 Built with ❤️ using Spring Boot
+
+---
+
+## Author
+kruthikroshan — Maintainer and original author.
+
+If you want, I can:
+- Add a `.gitignore` and remove `target/` from the repo history (recommended).
+- Generate GitHub Actions CI to build backend and frontend and push Docker images.
+- Produce Kubernetes manifests for deployment.
+
